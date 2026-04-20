@@ -1,0 +1,227 @@
+{
+  "clientes": {
+    "juan@mail.com": {
+      "password": "123",
+      "nombre": "Juan",
+      "historial": [
+        {
+          "tipo": "cambio contrase\u00f1a",
+          "fecha": "10/04/2026 14:19",
+          "items": [
+            "Contrase\u00f1a actualizada"
+          ]
+        },
+        {
+          "tipo": "compra",
+          "fecha": "10/04/2026 14:59",
+          "items": [
+            "bulbasaur x3"
+          ]
+        },
+        {
+          "tipo": "compra",
+          "fecha": "10/04/2026 15:04",
+          "items": [
+            "metapod x1"
+          ]
+        }
+      ]
+    },
+    "miguel@mail.com": {
+      "password": "123",
+      "nombre": "Miguel",
+      "historial": [
+        {
+          "tipo": "cambio contrase\u00f1a",
+          "fecha": "10/04/2026 14:21",
+          "items": [
+            "Contrase\u00f1a actualizada"
+          ]
+        }
+      ]
+    },
+    "felipe@mail.com": {
+      "password": "123",
+      "nombre": "Felipe",
+      "historial": []
+    },
+    "pepe@mail.com": {
+      "password": "123",
+      "nombre": "Pepe",
+      "historial": [
+        {
+          "tipo": "compra",
+          "fecha": "10/04/2026 18:11",
+          "items": [
+            "sobre brilliant stars x2(Total: $6000)"
+          ],
+          "estado": "recibido"
+        },
+        {
+          "tipo": "compra",
+          "fecha": "10/04/2026 18:11",
+          "items": [
+            "charizard x1(Total: $2000)"
+          ],
+          "estado": "recibido"
+        },
+        {
+          "tipo": "compra",
+          "fecha": "10/04/2026 20:04",
+          "items": [
+            "metapod x2 (Total: $1000)"
+          ],
+          "estado": "recibido"
+        },
+        {
+          "tipo": "devolucion",
+          "fecha": "10/04/2026 20:04",
+          "items": [
+            "metapod x1 (Devuelto)"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "11/04/2026 12:06",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "11/04/2026 12:55",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "11/04/2026 13:02",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "11/04/2026 13:34",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "11/04/2026 14:36",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        },
+        {
+          "tipo": "consulta catalogo",
+          "fecha": "11/04/2026 14:38",
+          "items": [
+            "Consult\u00f3 el cat\u00e1logo de productos"
+          ]
+        },
+        {
+          "tipo": "cambio contrasena",
+          "fecha": "15/04/2026 14:38",
+          "items": [
+            "Contrase\u00f1a actualizada"
+          ]
+        },
+        {
+          "tipo": "consulta catalogo",
+          "fecha": "15/04/2026 14:39",
+          "items": [
+            "Consult\u00f3 el cat\u00e1logo de productos"
+          ]
+        },
+        {
+          "tipo": "consulta catalogo",
+          "fecha": "15/04/2026 14:40",
+          "items": [
+            "Consult\u00f3 el cat\u00e1logo de productos"
+          ]
+        },
+        {
+          "tipo": "compra",
+          "fecha": "15/04/2026 14:40",
+          "items": [
+            "metapod x3 (Total: $1500)"
+          ],
+          "estado": "recibido"
+        },
+        {
+          "tipo": "cambio contrasena",
+          "fecha": "15/04/2026 15:01",
+          "items": [
+            "Contrase\u00f1a actualizada"
+          ]
+        },
+        {
+          "tipo": "confirmacion envio",
+          "fecha": "15/04/2026 15:04",
+          "items": [
+            "Confirm\u00f3 recepci\u00f3n de metapod x3 (Total: $1500)"
+          ]
+        },
+        {
+          "tipo": "devolucion",
+          "fecha": "15/04/2026 15:05",
+          "items": [
+            "metapod x1 (Devuelto)"
+          ]
+        },
+        {
+          "tipo": "conexion ejecutivo",
+          "fecha": "15/04/2026 15:06",
+          "items": [
+            "Solicit\u00f3 conexi\u00f3n con ejecutivo"
+          ]
+        }
+      ]
+    },
+    "guille@mail.com": {
+      "password": "123",
+      "nombre": "Guille",
+      "historial": []
+    },
+    "henry@mail.com": {
+      "password": "123",
+      "nombre": "Henry",
+      "historial": []
+    },
+    "silvia@mail.com": {
+      "password": "123",
+      "nombre": "Silvia",
+      "historial": []
+    },
+    "adolf@mail.com": {
+      "password": "123",
+      "nombre": "Adolf",
+      "historial": []
+    }
+  },
+  "ejecutivos": {
+    "admin@mail.com": {
+      "password": "adminjua123",
+      "nombre": "Admin",
+      "historial": []
+    },
+    "agus@mail.com": {
+      "password": "agus123",
+      "nombre": "Agus",
+      "historial": []
+    },
+    "romulo@mail.com": {
+      "password": "romulo123",
+      "nombre": "Romulo",
+      "historial": []
+    },
+    "dios@mail.com": {
+      "password": "dios123",
+      "nombre": "Dios",
+      "historial": []
+    }
+  }
+}

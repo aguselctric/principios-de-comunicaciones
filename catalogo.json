@@ -1,0 +1,22 @@
+{
+  "pikachu ex": {
+    "precio": 5000,
+    "stock": 20
+  },
+  "sobre brilliant stars": {
+    "precio": 3000,
+    "stock": 18
+  },
+  "metapod": {
+    "precio": 500,
+    "stock": 17
+  },
+  "charizard": {
+    "precio": 2000,
+    "stock": 19
+  },
+  "bulbasaur": {
+    "precio": 1000,
+    "stock": 20
+  }
+}
